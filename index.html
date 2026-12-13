@@ -1,257 +1,261 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ODS 4: Educación de calidad en el Perú</title>
-<style>body{margin:0;padding:12px;background:#fff}</style></head>
-<body>
-<div id="w4">
 <style>
-#w4{font-family:Arial,Helvetica,sans-serif;color:#1F1F1F;max-width:900px;margin:0 auto;font-size:15px;line-height:1.5}
-#w4 *{box-sizing:border-box}
-#w4 .hero{background:#7A0F1C;color:#fff;border-radius:18px;padding:26px;display:flex;gap:20px;align-items:center}
-#w4 .bdg{width:84px;height:84px;border-radius:50%;background:#C5192D;border:4px solid #fff;display:flex;align-items:center;justify-content:center;font:bold 48px Georgia,serif;flex:none}
-#w4 .hero h1{font:bold 28px Georgia,serif;margin:0}#w4 .hero p{margin:6px 0 0;color:#FBEDEE}
-#w4 nav{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}
-#w4 nav button{border:2px solid #C5192D;background:#fff;color:#C5192D;border-radius:20px;padding:7px 13px;font-size:13px;cursor:pointer}
-#w4 nav button.on{background:#C5192D;color:#fff}
-#w4 section{display:none}#w4 section.on{display:block}
-#w4 h2{font:bold 24px Georgia,serif;color:#7A0F1C;margin:6px 0 12px}
-#w4 h4{color:#C5192D;margin:16px 0 6px;font-size:16px}
-#w4 .box{background:#FBEDEE;border-radius:14px;padding:16px;margin:12px 0}
-#w4 .obj{font-style:italic;color:#7A0F1C;font-size:16px}
-#w4 table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
-#w4 th{background:#C5192D;color:#fff;text-align:left;padding:8px}
-#w4 td{border-bottom:1px solid #F3D3D7;padding:8px;vertical-align:top}
-#w4 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
-#w4 .cd{background:#FBEDEE;border-radius:14px;padding:14px}
-#w4 .cd b{color:#7A0F1C;display:block;font-size:16px}
-#w4 .big{font:bold 40px Georgia,serif;color:#C5192D;line-height:1.1}
-#w4 .tr{height:12px;background:#fff;border-radius:6px;overflow:hidden;margin-top:8px}
-#w4 .fl{height:100%;background:#C5192D;width:0;transition:width 1.4s}
-#w4 .src{font-size:12px;color:#6B6B6B;font-style:italic}
-#w4 blockquote{border-left:0;margin:12px 0;background:#FBEDEE;border-radius:14px;padding:14px 18px;font-style:italic;color:#7A0F1C}
-#w4 .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}
-#w4 .step{flex:1 1 150px;background:#FBEDEE;border-radius:14px;padding:12px;text-align:center}
-#w4 .num{width:34px;height:34px;border-radius:50%;background:#C5192D;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:bold}
-#w4 .map{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}
-#w4 .mt{background:#C5192D;color:#fff;border-radius:12px;padding:10px 12px;margin:6px 0}
-#w4 .ar{color:#C5192D;font-size:30px;font-weight:bold}
-#w4 .ph{border:2px dashed #C5192D;border-radius:14px;padding:18px;text-align:center;color:#C5192D;background:#fff;margin:12px 0}
-#w4 .ref p{padding-left:28px;text-indent:-28px;margin:8px 0;font-size:14px;word-break:break-word}
-#w4 .op{display:block;width:100%;text-align:left;background:#fff;border:2px solid #F3D3D7;border-radius:10px;padding:9px 12px;margin:6px 0;font-size:14px;cursor:pointer;color:#1F1F1F}
-#w4 .ok{background:#E6F4EA;border-color:#3A8F5C}#w4 .no{background:#FDE7E9;border-color:#C5192D}
-#w4 .bt{background:#C5192D;color:#fff;border:0;border-radius:20px;padding:8px 16px;cursor:pointer}
-#w4 .bt:disabled{opacity:.4}
-#w4 ul{margin:6px 0;padding-left:22px}
-#w4 footer{text-align:center;font-size:12px;color:#6B6B6B;margin-top:22px}
-</style>
+:root{--r:#C5192D;--d:#7A0F1C;--l:#FBEDEE;--l2:#F6DCE0;--t:#1F1F1F;--m:#666}
+*{box-sizing:border-box}
+body{margin:0;background:#F7F5F5;font-family:"Segoe UI",Roboto,Arial,sans-serif;color:var(--t);line-height:1.6;font-size:16px}
+.serif{font-family:Georgia,"Times New Roman",serif}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px 40px}
+/* barra superior */
+.top{background:var(--d);color:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px rgba(0,0,0,.18)}
+.top .in{max-width:980px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.top .b{width:38px;height:38px;border-radius:50%;background:var(--r);border:2px solid #fff;display:flex;align-items:center;justify-content:center;font:bold 20px Georgia,serif;flex:none}
+.top .tt{font:bold 17px Georgia,serif;line-height:1.2}.top .st{font-size:12px;color:#F3C9CF}
+.prog{height:4px;background:rgba(255,255,255,.2)}.prog i{display:block;height:100%;width:0;background:#fff;transition:width .4s}
+nav{display:flex;gap:6px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:none;border:0;background:#fff;color:var(--d);border-radius:22px;padding:8px 14px;font-size:14px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.08);display:flex;gap:7px;align-items:center}
+nav button b{width:22px;height:22px;border-radius:50%;background:var(--l);color:var(--r);font-size:12px;display:inline-flex;align-items:center;justify-content:center}
+nav button.on{background:var(--r);color:#fff}nav button.on b{background:#fff}
+section{display:none;animation:in .45s ease}section.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.panel{background:#fff;border-radius:22px;padding:28px;margin-top:12px;box-shadow:0 2px 14px rgba(0,0,0,.05)}
+.kick{display:inline-block;background:var(--l);color:var(--r);font-weight:bold;font-size:12px;letter-spacing:1px;text-transform:uppercase;border-radius:20px;padding:5px 12px}
+h2{font:bold 30px/1.2 Georgia,serif;color:var(--d);margin:10px 0 14px}
+h3{color:var(--r);font-size:18px;margin:24px 0 8px}
+p{margin:8px 0}
+.hero{background:linear-gradient(135deg,#7A0F1C 0%,#A3172A 60%,#C5192D 100%);color:#fff;border-radius:22px;padding:34px 30px;margin-top:12px;position:relative;overflow:hidden}
+.hero:after{content:"4";position:absolute;right:-10px;bottom:-70px;font:bold 260px Georgia,serif;color:rgba(255,255,255,.08)}
+.hero h1{font:bold 36px/1.15 Georgia,serif;margin:10px 0}.hero p{color:#FBEDEE;font-size:17px;max-width:620px}
+.hero .kick{background:rgba(255,255,255,.18);color:#fff}
+.obj{background:var(--l);border-radius:18px;padding:20px 22px 20px 40px;font:italic 19px/1.5 Georgia,serif;color:var(--d);position:relative}
+.obj:before{content:"“";position:absolute;left:10px;top:-14px;font-size:70px;color:var(--r);opacity:.35}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.cd{background:var(--l);border-radius:18px;padding:18px}
+.cd h4{margin:6px 0 4px;color:var(--d);font-size:17px}
+.cd p{margin:0;font-size:15px}
+.ix{cursor:pointer;transition:transform .2s,box-shadow .2s;background:#fff;border:2px solid var(--l2)}
+.ix:hover{transform:translateY(-3px);box-shadow:0 6px 16px rgba(197,25,45,.15)}
+.n{width:34px;height:34px;border-radius:50%;background:var(--r);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:bold}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0}
+th{background:var(--r);color:#fff;text-align:left;padding:10px}th:first-child{border-radius:10px 0 0 0}th:last-child{border-radius:0 10px 0 0}
+td{padding:10px;border-bottom:1px solid var(--l2);vertical-align:top}
+.chk{display:inline-block;width:18px;height:18px;border-radius:5px;background:var(--r);vertical-align:middle;margin-right:6px}
+.quote{border-left:5px solid var(--r);background:var(--l);border-radius:0 16px 16px 0;padding:14px 18px;font:italic 18px/1.5 Georgia,serif;color:var(--d)}
+.quote small{display:block;font:normal 13px Arial;color:var(--m);margin-top:6px}
+.img{display:block;max-width:100%;border-radius:16px;margin:14px auto;box-shadow:0 4px 18px rgba(0,0,0,.1)}
+.flow{display:flex;flex-wrap:wrap;gap:10px;counter-reset:f}
+.stp{flex:1 1 170px;background:var(--l);border-radius:16px;padding:16px;position:relative}
+.stp h4{margin:8px 0 2px;color:var(--d)}
+.vid{background:var(--d);border-radius:18px;padding:10px}.vid video{width:100%;display:block;border-radius:10px;background:#000}
+.ev{border-radius:18px;padding:18px}.ev h4{margin:0 0 6px;font-size:18px}
+.f{background:#E6F4EA}.f h4{color:#2E7D4F}.w{background:var(--l)}.w h4{color:var(--r)}.a{background:#FFF4E0}.a h4{color:#B26A00}
+.q{font-weight:bold;font-size:18px;margin-bottom:10px}
+.op{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--l2);border-radius:12px;padding:12px 14px;margin:8px 0;font-size:15px;cursor:pointer;color:var(--t);transition:border-color .2s}
+.op:hover:not(:disabled){border-color:var(--r)}.ok{background:#E6F4EA;border-color:#3A8F5C}.no{background:#FDE7E9;border-color:var(--r)}
+.qbar{height:8px;background:var(--l);border-radius:4px;overflow:hidden;margin-bottom:16px}.qbar i{display:block;height:100%;background:var(--r);width:0;transition:width .3s}
+.bt{background:var(--r);color:#fff;border:0;border-radius:22px;padding:10px 20px;font-size:15px;cursor:pointer}.bt:disabled{opacity:.4;cursor:default}
+.bt.g{background:#fff;color:var(--r);border:2px solid var(--r)}
+.pager{display:flex;justify-content:space-between;margin-top:18px;gap:10px}
+.ref p{padding-left:30px;text-indent:-30px;font-size:15px;word-break:break-word}
+.ref a{color:var(--r)}
+ul.cl{list-style:none;padding:0}ul.cl li{padding:8px 0 8px 32px;position:relative;border-bottom:1px solid var(--l2)}
+ul.cl li:before{content:"✓";position:absolute;left:4px;top:7px;width:20px;height:20px;border-radius:50%;background:var(--r);color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center}
+footer{text-align:center;color:var(--m);font-size:13px;margin-top:26px}
+@media(max-width:600px){.hero h1{font-size:28px}h2{font-size:25px}.panel{padding:20px}}
+</style></head>
+<body>
+<div class="top"><div class="in"><div class="b">4</div><div><div class="tt">ODS 4: Educación de calidad en el Perú</div><div class="st">Miguel Augusto Soto Cahui · Ingeniería Civil · Universidad Continental</div></div></div><div class="prog"><i id="pg"></i></div></div>
 
-<div class="hero"><div class="bdg">4</div><div><h1>ODS 4: Educación de calidad en el Perú</h1><p>Brechas de aprendizaje y brecha digital en la educación básica</p></div></div>
-
+<div class="wrap">
 <nav id="nv">
-<button data-s="s1" class="on">Inicio</button><button data-s="s2">Índice y objetivo</button><button data-s="s3">Planificación</button><button data-s="s4">ODS 4 en el Perú</button><button data-s="s5">Mi propuesta</button><button data-s="s10">Presentación</button><button data-s="s6">Quiz</button><button data-s="s11">Recursos digitales</button><button data-s="s7">Video y autoevaluación</button><button data-s="s8">Referencias</button><button data-s="s9">Seguridad</button>
+<button data-s="s1" class="on"><b>1</b>Índice y objetivo</button>
+<button data-s="s2"><b>2</b>Planificación</button>
+<button data-s="s3"><b>3</b>ODS 4 en el Perú</button>
+<button data-s="s4"><b>4</b>Mi propuesta</button>
+<button data-s="s5"><b>5</b>Video y autoevaluación</button>
+<button data-s="s6"><b>6</b>Quiz</button>
+<button data-s="s7"><b>7</b>Recursos</button>
+<button data-s="s8"><b>8</b>Referencias y privacidad</button>
 </nav>
 
+<!-- 1 -->
 <section id="s1" class="on">
-<h2>Inicio</h2>
-<div class="box">
-<p><b>Universidad Continental</b></p>
-<p><b>Asignatura:</b> Estrategias y Herramientas Digitales para el Aprendizaje</p>
-<p><b>Objetivo de Desarrollo Sostenible:</b> ODS 4 – Educación de calidad: <i>Garantizar una educación inclusiva y equitativa de calidad y promover oportunidades de aprendizaje permanente para todos.</i></p>
-</div>
+<div class="hero"><span class="kick">Objetivo de Desarrollo Sostenible 4</span>
+<h1>Aprender de verdad, en la ciudad y en el campo</h1>
+<p>Un análisis de las brechas de aprendizaje y de acceso digital en la educación básica del Perú, con una propuesta desde la ingeniería civil.</p></div>
+<div class="panel">
+<span class="kick">Objetivo general</span>
+<div class="obj" style="margin-top:14px">Analizar la situación actual de la calidad educativa en el Perú, con énfasis en las brechas de aprendizaje y de acceso digital entre zonas urbanas y rurales, para proponer una solución desde la ingeniería civil que contribuya al ODS 4.</div>
+<h3>Objetivos específicos</h3>
 <div class="grid">
-<div class="cd"><b>Estudiante</b>Soto Cahui, Miguel Augusto</div>
-<div class="cd"><b>Carrera</b>Ingeniería Civil</div>
-<div class="cd"><b>Año</b>2026</div>
+<div class="cd"><span class="n">1</span><h4>Indagar</h4><p>los resultados de la ENLA y de PISA en el Perú.</p></div>
+<div class="cd"><span class="n">2</span><h4>Identificar</h4><p>la brecha de conectividad de los estudiantes rurales.</p></div>
+<div class="cd"><span class="n">3</span><h4>Proponer</h4><p>una infraestructura educativa rural conectada.</p></div>
+<div class="cd"><span class="n">4</span><h4>Difundir</h4><p>lo aprendido con contenido digital original.</p></div>
+</div>
+<h3>Índice</h3>
+<div class="grid" id="ix"></div>
 </div>
 </section>
 
-<section id="s2">
-<h2>Índice y objetivo</h2>
-<h4>Objetivo general</h4>
-<div class="box obj">Analizar la situación actual de la calidad educativa en el Perú, con énfasis en las brechas de aprendizaje y de acceso digital entre zonas urbanas y rurales, para proponer una solución desde la ingeniería civil que contribuya al ODS 4.</div>
-<h4>Objetivos específicos</h4>
-<ul>
-<li><b>Indagar</b> los resultados recientes de la ENLA y de PISA en el Perú.</li>
-<li><b>Identificar</b> la brecha de conectividad que afecta a los estudiantes rurales.</li>
-<li><b>Proponer</b> una infraestructura educativa rural conectada (meta 4.a).</li>
-<li><b>Difundir</b> los hallazgos con contenido digital original.</li>
-</ul>
-<h4>Índice</h4>
-<ol><li>Inicio</li><li>Índice y objetivo</li><li>Planificación</li><li>El ODS 4 en el Perú</li><li>Mi propuesta</li><li>Presentación</li><li>Quiz interactivo</li><li>Recursos digitales</li><li>Video y autoevaluación</li><li>Referencias</li><li>Seguridad y privacidad</li></ol>
-</section>
-
-<section id="s3">
-<h2>Planificación del trabajo</h2>
-<p>Planifiqué el trabajo de forma individual: definí el ODS, el objetivo, el cronograma y las herramientas, y registré mis decisiones en un acta de planificación guardada en Google Drive. Los bloques de trabajo los organicé en Google Calendar.</p>
-<h4>Cronograma</h4>
+<!-- 2 -->
+<section id="s2"><div class="panel">
+<span class="kick">Paso 2</span><h2>Planificación del trabajo</h2>
+<p>Planifiqué el trabajo de forma individual: definí el tema, el objetivo, las herramientas y un cronograma de siete días. Mis decisiones quedaron registradas en un acta guardada en Google Drive, y los bloques de trabajo los organicé en Google Calendar.</p>
+<h3>Cronograma</h3>
 <table><tr><th>Día</th><th>Actividad</th><th>Herramienta</th></tr>
-<tr><td>1</td><td>Planificación y carpeta en Drive</td><td>Google Drive, Google Calendar</td></tr>
-<tr><td>2</td><td>Búsqueda y fichaje de fuentes</td><td>Repositorio Minedu, INEI, CEPAL</td></tr>
-<tr><td>3</td><td>Diagnóstico y propuesta</td><td>Google Docs</td></tr>
-<tr><td>4</td><td>Infografía, presentación y diagrama</td><td>Google Slides</td></tr>
-<tr><td>5</td><td>Grabación y edición del video</td><td>Contiverso / CapCut</td></tr>
-<tr><td>6</td><td>Armado del sitio y referencias</td><td>Google Sites</td></tr>
+<tr><td>1</td><td>Elección del tema, objetivo y carpeta de trabajo</td><td>Google Drive, Google Calendar</td></tr>
+<tr><td>2</td><td>Búsqueda y fichaje de fuentes oficiales</td><td>Repositorio Minedu, INEI, CEPAL</td></tr>
+<tr><td>3</td><td>Redacción del diagnóstico y la propuesta</td><td>Google Docs</td></tr>
+<tr><td>4</td><td>Infografía, diagrama y diapositivas</td><td>Diseño propio, Google Slides</td></tr>
+<tr><td>5</td><td>Video animado y narración</td><td>HTML/CSS, CapCut</td></tr>
+<tr><td>6</td><td>Esta web, el Google Site y las referencias</td><td>GitHub Pages, Google Sites</td></tr>
 <tr><td>7</td><td>Revisión con la rúbrica y entrega (día de reserva)</td><td>Lista de verificación</td></tr></table>
-<h4>Estrategias</h4>
-<ul>
-<li>Bloques de trabajo de 50 minutos agendados en Google Calendar.</li>
-<li>Fuentes oficiales primero (Minedu, INEI, CEPAL, OCDE) y prensa confiable para contrastar.</li>
-<li>Red de aprendizaje: consulta al docente en asesoría y revisión del video por un compañero.</li>
-<li>Plan B: el día 7 queda como reserva para lo que no se termine a tiempo.</li>
-</ul>
-<h4>Repositorio en Google Drive</h4>
+<h3>Estrategias</h3>
 <div class="grid">
-<div class="cd"><b>01_Planificacion</b>Acta de planificación y cronograma</div>
-<div class="cd"><b>02_Fuentes</b>PDF, fichas, referencias APA</div>
-<div class="cd"><b>03_Borradores</b>Diagnóstico y propuesta</div>
-<div class="cd"><b>04_Multimedia</b>Presentación, infografía, diagrama, video</div>
-<div class="cd"><b>05_Entrega</b>Hoja de entrega en PDF</div>
+<div class="cd"><h4>Bloques de 50 min</h4><p>Agendados en Google Calendar con recordatorios.</p></div>
+<div class="cd"><h4>Fuentes oficiales primero</h4><p>Minedu, INEI, CEPAL y OCDE; luego prensa para contrastar.</p></div>
+<div class="cd"><h4>Red de aprendizaje</h4><p>Consultas al docente en asesoría y opinión de un compañero sobre el video.</p></div>
+<div class="cd"><h4>Plan B</h4><p>El día 7 queda libre para lo que no se termine a tiempo.</p></div>
 </div>
-</section>
+</div></section>
 
-<section id="s4">
-<h2>El ODS 4 en el Perú</h2>
-<p>Según la CEPAL, "la consecución de una educación de calidad es la base para mejorar la vida de las personas y el desarrollo sostenible" (Naciones Unidas, 2018, p. 27). Sus metas incluyen que todos los niños terminen la primaria y la secundaria con aprendizajes efectivos (meta 4.1), que más jóvenes tengan competencias técnicas y digitales (meta 4.4) y que las escuelas cuenten con electricidad, internet y computadoras (meta 4.a).</p>
-<h4>Cifras clave <button class="bt" id="vb" style="margin-left:8px;font-size:12px">Animar</button></h4>
-<div class="grid">
-<div class="cd"><div class="big">32,8 %</div>de escolares de 4.º de primaria logró nivel satisfactorio en lectura (ENLA 2024)<div class="tr"><div class="fl" data-v="32.8"></div></div><div class="src">La República (2025)</div></div>
-<div class="cd"><div class="big">50 %</div>de estudiantes de 15 años alcanzó el nivel básico en lectura (PISA 2022)<div class="tr"><div class="fl" data-v="50"></div></div><div class="src">Minedu (2023)</div></div>
-<div class="cd"><div class="big">34 %</div>lo alcanzó en matemática, la competencia más rezagada (PISA 2022)<div class="tr"><div class="fl" data-v="34"></div></div><div class="src">Minedu (2023)</div></div>
-<div class="cd"><div class="big">13,2 %</div>de estudiantes rurales tiene acceso a internet<div class="tr"><div class="fl" data-v="13.2"></div></div><div class="src">El Peruano (2026)</div></div>
-</div>
-<h4>¿Cómo se evidencia en el Perú?</h4>
-<ul>
-<li><b>Aprendizajes bajos:</b> en la ENLA 2024, casi 7 de cada 10 niños de 4.º de primaria no comprenden adecuadamente lo que leen (La República, 2025).</li>
-<li><b>Resultados internacionales:</b> en PISA 2022, el Perú mantuvo sus resultados en lectura y ciencia, pero bajó en matemática (Ministerio de Educación del Perú [Minedu], 2023).</li>
-<li><b>Brecha digital rural:</b> solo el 13,2 % de los estudiantes rurales tiene internet y apenas el 5,5 % de los hogares rurales tiene computadora (El Peruano, 2026).</li>
-<li><b>Avances:</b> el Minedu impulsa una plataforma educativa offline para que los estudiantes rurales accedan a contenidos desde el celular sin internet (El Peruano, 2026).</li>
-</ul>
-<p style="text-align:center"><img src="infografia.png" alt="Infografía ODS 4 en cifras: Perú" style="max-width:100%;width:520px;border-radius:14px"></p>
-<div class="box"><b>Conclusión:</b> el Perú ha mejorado el acceso a la escuela, pero el reto principal es la calidad y la equidad de los aprendizajes, sobre todo entre zonas urbanas y rurales.</div>
-</section>
+<!-- 3 -->
+<section id="s3"><div class="panel">
+<span class="kick">Paso 3 · Diagnóstico</span><h2>El ODS 4 en el Perú</h2>
+<div class="quote">“La consecución de una educación de calidad es la base para mejorar la vida de las personas y el desarrollo sostenible”<small>Naciones Unidas (2018, p. 27)</small></div>
+<p style="margin-top:14px">El ODS 4 tiene metas concretas: que todos los niños terminen el colegio con aprendizajes efectivos (meta 4.1), que más jóvenes tengan competencias técnicas y digitales (meta 4.4) y que las escuelas cuenten con electricidad, internet y computadoras (meta 4.a).</p>
+<h3>¿Qué nos dicen los datos?</h3>
+<p><b>Leer y comprender sigue siendo un reto.</b> Según la última evaluación nacional, apenas un tercio de los niños de cuarto de primaria alcanza el nivel esperado en lectura (La República, 2025).</p>
+<p><b>Matemática es la competencia más rezagada.</b> En PISA 2022, el Perú mantuvo sus resultados en lectura y ciencia, pero retrocedió en matemática (Ministerio de Educación del Perú [Minedu], 2023).</p>
+<p><b>La brecha es también digital.</b> En el campo, muy pocos estudiantes tienen internet y casi ningún hogar cuenta con computadora, lo que los deja fuera de los recursos educativos digitales (El Peruano, 2026).</p>
+<p><b>Hay avances.</b> El Minedu impulsa una plataforma educativa que funciona sin internet desde el celular (El Peruano, 2026), una señal de que las soluciones <i>offline</i> son viables.</p>
+<img class="img" src="infografia.png" alt="Infografía ODS 4 en cifras: Perú" style="width:520px">
+<p style="text-align:center;font-size:13px;color:var(--m)">Infografía de elaboración propia con datos de La República (2025), Minedu (2023) y El Peruano (2026).</p>
+<div class="cd" style="margin-top:10px"><b>Conclusión:</b> el Perú logró que más niños vayan a la escuela; el reto pendiente es la <b>calidad</b> y la <b>equidad</b> de lo que aprenden, sobre todo en zonas rurales.</div>
+</div></section>
 
-<section id="s5">
-<h2>Mi propuesta: Aula Conectada Solar</h2>
-<p><b>Problema:</b> muchas escuelas rurales no tienen internet ni energía estable, por lo que sus estudiantes no pueden usar recursos digitales para aprender.</p>
-<p><b>Propuesta:</b> diseñar, desde la ingeniería civil, un módulo de aula rural estándar y replicable.</p>
+<!-- 4 -->
+<section id="s4"><div class="panel">
+<span class="kick">Paso 4 · Meta 4.a</span><h2>Mi propuesta: Aula Conectada Solar</h2>
+<p><b>Problema:</b> muchas escuelas rurales no tienen internet ni energía estable, así que sus estudiantes no pueden aprovechar los recursos digitales.</p>
+<p><b>Idea:</b> diseñar, desde la ingeniería civil, un módulo de aula rural estándar y replicable que funcione incluso sin señal.</p>
+<img class="img" src="diagrama.png" alt="Diagrama: Aula Conectada Solar y metas del ODS 4">
+<h3>¿Qué incluye el módulo?</h3>
 <div class="grid">
-<div class="cd"><span class="num">1</span><b>Estructura local</b>Adobe estabilizado o albañilería confinada, con diseño bioclimático para el frío altoandino o el calor amazónico.</div>
-<div class="cd"><span class="num">2</span><b>Energía solar</b>Paneles y baterías para laptops, tablets y proyector.</div>
-<div class="cd"><span class="num">3</span><b>Conectividad</b>Antena satelital o 4G para acceso a internet.</div>
-<div class="cd"><span class="num">4</span><b>Servidor offline</b>Contenidos educativos disponibles aun sin señal.</div>
+<div class="cd"><span class="n">1</span><h4>Estructura local</h4><p>Adobe estabilizado o albañilería confinada, con diseño bioclimático según la zona.</p></div>
+<div class="cd"><span class="n">2</span><h4>Energía solar</h4><p>Paneles y baterías para laptops, tablets y proyector.</p></div>
+<div class="cd"><span class="n">3</span><h4>Conectividad</h4><p>Antena satelital o 4G para acceso a internet.</p></div>
+<div class="cd"><span class="n">4</span><h4>Servidor offline</h4><p>Lecturas, videos y ejercicios disponibles sin señal.</p></div>
 </div>
-<h4>¿Cómo se implementaría?</h4>
+<h3>¿Cómo se implementaría?</h3>
 <div class="flow">
-<div class="step"><span class="num">1</span><br><b>Diagnóstico</b><br>Escuelas rurales sin conectividad (datos Minedu)</div>
-<div class="step"><span class="num">2</span><br><b>Expediente tipo</b><br>Planos, metrados y presupuesto replicables</div>
-<div class="step"><span class="num">3</span><br><b>Financiamiento</b><br>Obras por impuestos o presupuesto regional</div>
-<div class="step"><span class="num">4</span><br><b>Capacitación</b><br>Docentes: uso del aula y mantenimiento</div>
+<div class="stp"><span class="n">1</span><h4>Diagnóstico</h4>Escuelas rurales sin conectividad, con datos del Minedu.</div>
+<div class="stp"><span class="n">2</span><h4>Expediente tipo</h4>Planos, metrados y presupuesto replicables por municipios.</div>
+<div class="stp"><span class="n">3</span><h4>Financiamiento</h4>Obras por impuestos o presupuesto regional.</div>
+<div class="stp"><span class="n">4</span><h4>Capacitación</h4>Docentes formados en el uso y mantenimiento.</div>
 </div>
-<h4>Relación con las metas del ODS 4</h4>
-<div class="map">
-<div class="cd"><b>Aula Conectada Solar</b>Miguel Soto · Ingeniería Civil</div>
-<div class="ar">→</div>
-<div><div class="mt"><b>Meta 4.a</b> (principal): escuelas con energía, internet y equipos</div><div class="mt"><b>Meta 4.1</b>: mejores aprendizajes</div><div class="mt"><b>Meta 4.4</b>: competencias digitales</div></div>
-</div>
-<p style="text-align:center"><img src="diagrama.png" alt="Diagrama: Aula Conectada Solar y metas del ODS 4" style="max-width:100%;border-radius:14px"></p>
-<div class="box"><b>Indicadores de logro:</b> aulas instaladas, porcentaje de estudiantes con acceso a recursos digitales y mejora en la ENLA de las escuelas beneficiadas.</div>
-</section>
+<div class="cd" style="margin-top:14px;background:var(--d);color:#fff"><b>¿Cómo mediría el logro?</b> Aulas instaladas, porcentaje de estudiantes con acceso a recursos digitales y mejora en la ENLA de las escuelas beneficiadas.</div>
+</div></section>
 
-<section id="s6">
-<h2>Quiz interactivo</h2>
-<p>Pon a prueba lo que aprendiste sobre el ODS 4 en el Perú.</p>
-<div class="box"><div id="qq" style="font-weight:bold;margin-bottom:8px"></div><div id="qo"></div><div id="qf" style="min-height:20px;margin-top:6px;font-size:14px"></div>
-<div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px"><span id="qn" class="src"></span><button class="bt" id="qb" disabled>Siguiente</button></div></div>
-</section>
-
-<section id="s10">
-<h2>Presentación: ODS 4 en el Perú</h2>
-<p>Presentación de elaboración propia hecha en Google Slides. Usa las flechas para avanzar.</p>
-<div style="position:relative;background:#7A0F1C;border-radius:14px;padding:10px">
-<img id="sli" src="slides/1.jpg" alt="Diapositiva" style="width:100%;display:block;border-radius:8px;background:#fff">
-</div>
-<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px">
-<button class="bt" id="spv">◀ Anterior</button><span id="sct" class="src">1 / 9</span><button class="bt" id="snx">Siguiente ▶</button>
-</div>
-</section>
-<section id="s11">
-<h2>Recursos y herramientas digitales</h2>
-<p>Para este trabajo creé contenido original en distintos formatos y con diversas herramientas digitales:</p>
-<table><tr><th>Contenido</th><th>Formato</th><th>Herramienta</th></tr>
-<tr><td>Sitio principal del trabajo</td><td>Sitio web</td><td>Google Sites</td></tr>
-<tr><td>Esta web interactiva (pestañas, cifras animadas, quiz)</td><td>HTML, CSS y JavaScript</td><td>GitHub Pages</td></tr>
-<tr><td>Presentación "ODS 4 en el Perú"</td><td>Diapositivas</td><td>Google Slides</td></tr>
-<tr><td>Infografía "ODS 4 en cifras: Perú"</td><td>Imagen</td><td>Diseño propio</td></tr>
-<tr><td>Diagrama de la propuesta</td><td>Diagrama</td><td>Diseño propio</td></tr>
-<tr><td>Contenido, guion y acta de planificación</td><td>Documentos</td><td>Google Docs</td></tr>
-<tr><td>Video de exposición animado</td><td>Video (animación web + narración)</td><td>HTML/CSS + CapCut</td></tr>
-<tr><td>Repositorio de archivos</td><td>Carpetas organizadas</td><td>Google Drive</td></tr>
-<tr><td>Cronograma y recordatorios</td><td>Calendario</td><td>Google Calendar</td></tr>
-</table>
-<h4>Repositorio en Google Drive</h4>
-<p>Todo el material está organizado en la carpeta <b>EF_ODS4_Educacion_Peru</b>, con subcarpetas por etapa (Planificación, Fuentes, Borradores, Multimedia y Entrega) y nombres de archivo con fecha y tema.</p>
-</section>
-<section id="s7">
-<h2>Video y autoevaluación</h2>
-<div style="background:#7A0F1C;border-radius:14px;padding:10px;margin:10px 0">
-<video src="video.mp4" controls playsinline preload="metadata" style="width:100%;display:block;border-radius:8px;background:#000"></video>
-</div>
-<p>En el video explico la importancia del ODS 4, la situación del Perú, mi propuesta y una reflexión sobre mi desempeño.</p>
+<!-- 5 -->
+<section id="s5"><div class="panel">
+<span class="kick">Paso 5 · Exposición</span><h2>Video y autoevaluación</h2>
+<p>En este video expongo por qué el ODS 4 es importante para el Perú, presento mi propuesta y reflexiono sobre mi desempeño.</p>
+<div class="vid"><video src="video.mp4" controls playsinline preload="metadata"></video></div>
+<h3>Mi autoevaluación</h3>
 <div class="grid">
-<div class="cd"><b>Fortalezas</b>Organicé el trabajo con un cronograma claro y manejo bien las herramientas digitales de diseño y de creación de sitios web.</div>
-<div class="cd"><b>Debilidades</b>Al inicio busqué datos en fuentes no oficiales y tuve que verificarlos de nuevo; además dejé la revisión de las citas APA para el final.</div>
-<div class="cd"><b>Ajustes</b>Empezaré cada investigación por fuentes oficiales, registraré las referencias desde el primer día y revisaré mi avance con la rúbrica a mitad del plazo.</div>
+<div class="ev f"><h4>✔ Fortalezas</h4>Organicé el trabajo con un cronograma claro y manejo bien las herramientas digitales de diseño, video y creación de sitios web.</div>
+<div class="ev w"><h4>✖ Debilidades</h4>Al inicio busqué datos en fuentes no oficiales y tuve que verificarlos de nuevo; además dejé la revisión de las citas APA para el final.</div>
+<div class="ev a"><h4>➜ Ajustes</h4>Empezaré cada investigación por fuentes oficiales, registraré las referencias desde el primer día y revisaré mi avance con la rúbrica a mitad del plazo.</div>
 </div>
-</section>
+</div></section>
 
-<section id="s8" class="ref">
-<h2>Referencias (APA 7.ª edición)</h2>
-<p>El Peruano. (2026, 4 de noviembre). <i>Minedu brinda contenidos digitales a estudiantes de zonas rurales que no cuentan con internet</i>. https://elperuano.pe/noticia/308349-minedu-brinda-contenidos-digitales-a-estudiantes-de-zonas-rurales-que-no-cuentan-con-internet</p>
-<p>La República. (2025, 14 de abril). <i>Minedu revela que solo 3 de cada 10 escolares de cuarto de primaria entiende lo que lee</i>. https://larepublica.pe/sociedad/2025/04/14/minedu-revela-que-solo-3-de-cada-10-escolares-de-cuarto-de-primaria-entiende-lo-que-lee-brecha-se-intensifica-en-regiones-amazonicas-746998</p>
-<p>Ministerio de Educación del Perú. (2023, 5 de diciembre). <i>PISA 2022: el Perú mantiene sus resultados en las competencias de lectura y ciencia</i> [Nota de prensa]. https://www.gob.pe/institucion/minedu/noticias/877904-pisa-2022-el-peru-mantiene-sus-resultados-en-las-competencias-de-lectura-y-ciencia</p>
-<p>Ministerio de Educación del Perú, Oficina de Medición de la Calidad de los Aprendizajes. (2025). <i>Reporte técnico de la Evaluación Nacional de Logros de Aprendizaje de Estudiantes (ENLA) 2024</i>. https://repositorio.minedu.gob.pe/handle/20.500.12799/11465</p>
-<p>Naciones Unidas. (2018). <i>La Agenda 2030 y los Objetivos de Desarrollo Sostenible: una oportunidad para América Latina y el Caribe</i> (LC/G.2681-P/Rev.3). CEPAL. https://repositorio.cepal.org/server/api/core/bitstreams/cb30a4de-7d87-4e79-8e7a-ad5279038718/content</p>
-<div class="box" style="font-size:14px"><b>Créditos:</b> infografía, diagrama, presentación, quiz y este sitio son de elaboración propia. <b>Tipos de cita:</b> directa (sección ODS 4, con página) e indirectas (paráfrasis con autor y año).</div>
-</section>
+<!-- 6 -->
+<section id="s6"><div class="panel">
+<span class="kick">Paso 6 · Interactivo</span><h2>¿Cuánto aprendiste?</h2>
+<p>Cinco preguntas para comprobar lo que viste en la web y en el video.</p>
+<div class="qbar"><i id="qp"></i></div>
+<div id="qq" class="q"></div><div id="qo"></div><div id="qf" style="min-height:24px;margin-top:8px"></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px"><span id="qn" style="color:var(--m);font-size:14px"></span><button class="bt" id="qb" disabled>Siguiente</button></div>
+</div></section>
 
-<section id="s9">
-<h2>Seguridad y privacidad</h2>
-<ul>
-<li>El sitio se creó con la cuenta institucional y se publicó con acceso restringido a la Universidad Continental.</li>
-<li>El docente fue agregado como editor desde la cuenta institucional.</li>
-<li>No se publican DNI, teléfono, dirección ni correo personal; solo nombre, código, carrera y foto.</li>
-<li>Los datos usados son estadísticas oficiales agregadas; no hay datos personales de terceros.</li>
-<li>La carpeta de Drive no está abierta a "cualquier persona con el enlace".</li>
-<li>La cuenta tiene verificación en dos pasos y contraseña segura.</li>
+<!-- 7 -->
+<section id="s7"><div class="panel">
+<span class="kick">Paso 7</span><h2>Recursos y repositorio digital</h2>
+<p>Cada formato cumple una función distinta dentro del trabajo:</p>
+<table><tr><th>Contenido</th><th>Función</th><th>Herramienta</th></tr>
+<tr><td>Google Site</td><td>Portada y punto de entrega del trabajo</td><td>Google Sites</td></tr>
+<tr><td>Esta web interactiva</td><td>Contenido completo, navegación por pasos y quiz</td><td>HTML, CSS, JavaScript y GitHub Pages</td></tr>
+<tr><td>Video animado narrado</td><td>Exposición y autoevaluación</td><td>Animación web + CapCut</td></tr>
+<tr><td>Infografía</td><td>Resumir las cifras en una imagen</td><td>Diseño propio</td></tr>
+<tr><td>Diagrama</td><td>Relacionar la propuesta con las metas</td><td>Diseño propio</td></tr>
+<tr><td>Diapositivas</td><td>Guion visual del video</td><td>Google Slides</td></tr>
+<tr><td>Documentos</td><td>Acta de planificación, contenido y guion</td><td>Google Docs</td></tr>
+</table>
+<h3>Repositorio en Google Drive</h3>
+<p>Todo el material está organizado en la carpeta <b>EF_ODS4_Educacion_Peru</b>, con una subcarpeta por etapa y nombres de archivo con fecha y tema:</p>
+<div class="grid">
+<div class="cd"><h4>01_Planificacion</h4><p>Acta y cronograma</p></div>
+<div class="cd"><h4>02_Fuentes</h4><p>PDF y referencias</p></div>
+<div class="cd"><h4>03_Borradores</h4><p>Diagnóstico y propuesta</p></div>
+<div class="cd"><h4>04_Multimedia</h4><p>Video, infografía, diagrama, slides</p></div>
+<div class="cd"><h4>05_Entrega</h4><p>Hoja de entrega en PDF</p></div>
+</div>
+</div></section>
+
+<!-- 8 -->
+<section id="s8"><div class="panel ref">
+<span class="kick">Paso 8</span><h2>Referencias (APA 7.ª edición)</h2>
+<p>El Peruano. (2026, 4 de noviembre). <i>Minedu brinda contenidos digitales a estudiantes de zonas rurales que no cuentan con internet</i>. <a href="https://elperuano.pe/noticia/308349-minedu-brinda-contenidos-digitales-a-estudiantes-de-zonas-rurales-que-no-cuentan-con-internet" target="_blank">https://elperuano.pe/noticia/308349-minedu-brinda-contenidos-digitales-a-estudiantes-de-zonas-rurales-que-no-cuentan-con-internet</a></p>
+<p>La República. (2025, 14 de abril). <i>Minedu revela que solo 3 de cada 10 escolares de cuarto de primaria entiende lo que lee</i>. <a href="https://larepublica.pe/sociedad/2025/04/14/minedu-revela-que-solo-3-de-cada-10-escolares-de-cuarto-de-primaria-entiende-lo-que-lee-brecha-se-intensifica-en-regiones-amazonicas-746998" target="_blank">https://larepublica.pe/sociedad/2025/04/14/minedu-revela-que-solo-3-de-cada-10-escolares-de-cuarto-de-primaria-entiende-lo-que-lee-brecha-se-intensifica-en-regiones-amazonicas-746998</a></p>
+<p>Ministerio de Educación del Perú. (2023, 5 de diciembre). <i>PISA 2022: el Perú mantiene sus resultados en las competencias de lectura y ciencia</i> [Nota de prensa]. <a href="https://www.gob.pe/institucion/minedu/noticias/877904-pisa-2022-el-peru-mantiene-sus-resultados-en-las-competencias-de-lectura-y-ciencia" target="_blank">https://www.gob.pe/institucion/minedu/noticias/877904-pisa-2022-el-peru-mantiene-sus-resultados-en-las-competencias-de-lectura-y-ciencia</a></p>
+<p>Ministerio de Educación del Perú, Oficina de Medición de la Calidad de los Aprendizajes. (2025). <i>Reporte técnico de la Evaluación Nacional de Logros de Aprendizaje de Estudiantes (ENLA) 2024</i>. <a href="https://repositorio.minedu.gob.pe/handle/20.500.12799/11465" target="_blank">https://repositorio.minedu.gob.pe/handle/20.500.12799/11465</a></p>
+<p>Naciones Unidas. (2018). <i>La Agenda 2030 y los Objetivos de Desarrollo Sostenible: una oportunidad para América Latina y el Caribe</i> (LC/G.2681-P/Rev.3). CEPAL. <a href="https://repositorio.cepal.org/server/api/core/bitstreams/cb30a4de-7d87-4e79-8e7a-ad5279038718/content" target="_blank">https://repositorio.cepal.org/server/api/core/bitstreams/cb30a4de-7d87-4e79-8e7a-ad5279038718/content</a></p>
+<div class="cd" style="font-size:15px"><b>Derechos de autor:</b> la web, el video, la infografía, el diagrama, las diapositivas y el quiz son de elaboración propia. Usé una cita directa (con número de página) y citas indirectas (paráfrasis con autor y año).</div>
+<h2 style="margin-top:28px">Privacidad y protección de la información</h2>
+<ul class="cl">
+<li>El Google Site se creó con la cuenta institucional y es visible solo para la Universidad Continental.</li>
+<li>El docente tiene permiso de editor desde la cuenta institucional.</li>
+<li>Esta web pública no muestra DNI, código, teléfono, dirección ni correo; esos datos están solo en el Google Site.</li>
+<li>Los datos usados son estadísticas oficiales agregadas; no hay información personal de terceros.</li>
+<li>La carpeta de Drive no está abierta a "cualquier persona con el enlace", y la cuenta tiene verificación en dos pasos.</li>
 </ul>
-</section>
+</div></section>
 
-<footer>Elaboración propia · Miguel Augusto Soto Cahui · Universidad Continental, 2026</footer>
+<div class="pager"><button class="bt g" id="pv">← Anterior</button><button class="bt" id="nx">Siguiente →</button></div>
+<footer>Elaboración propia · Miguel Augusto Soto Cahui · Universidad Continental · 2026</footer>
+</div>
 
 <script>
 (function(){
-var R=document.getElementById("w4"),B=R.querySelectorAll("#nv button");
-function go(id){for(var i=0;i<B.length;i++)B[i].className=B[i].getAttribute("data-s")==id?"on":"";var S=R.querySelectorAll("section");for(var j=0;j<S.length;j++)S[j].className=S[j].id==id?"on"+(id=="s8"?" ref":""):(S[j].id=="s8"?"ref":"");if(id=="s4")anim();try{R.scrollIntoView()}catch(e){}}
-for(var i=0;i<B.length;i++)B[i].onclick=function(){go(this.getAttribute("data-s"))};
-function anim(){var f=R.querySelectorAll(".fl");for(var k=0;k<f.length;k++){f[k].style.width="0";(function(e){setTimeout(function(){e.style.width=e.getAttribute("data-v")+"%"},60)})(f[k])}}
-document.getElementById("vb").onclick=anim;
-var si=1,SN=9;function sl(d){si=Math.min(SN,Math.max(1,si+d));document.getElementById("sli").src="slides/"+si+".jpg";document.getElementById("sct").textContent=si+" / "+SN}
-document.getElementById("spv").onclick=function(){sl(-1)};document.getElementById("snx").onclick=function(){sl(1)};
-for(var pi=2;pi<=SN;pi++){var im=new Image();im.src="slides/"+pi+".jpg"}
-var Q=[["¿Qué busca el ODS 4?",["Erradicar el hambre","Educación inclusiva, equitativa y de calidad para todos","Energía limpia y asequible"],1,"El ODS 4 busca garantizar una educación inclusiva, equitativa y de calidad (Naciones Unidas, 2018)."],
-["En la ENLA 2024, ¿cuántos escolares de 4.º de primaria comprenden bien lo que leen?",["Alrededor de 3 de cada 10","Alrededor de 6 de cada 10","Casi todos"],0,"Solo el 32,8 % alcanzó el nivel satisfactorio en lectura."],
-["En PISA 2022, ¿qué competencia tuvo el resultado más bajo en el Perú?",["Lectura","Ciencia","Matemática"],2,"Solo el 34 % alcanzó el nivel básico en matemática."],
+var B=[].slice.call(document.querySelectorAll("#nv button")),S=[].slice.call(document.querySelectorAll("section")),cur=0;
+var ix=document.getElementById("ix");
+B.forEach(function(b,i){if(i==0)return;var d=document.createElement("div");d.className="cd ix";d.innerHTML='<span class="n">'+(i+1)+'</span><h4>'+b.textContent.replace(/^\d+/,"")+'</h4>';d.onclick=function(){go(i)};ix.appendChild(d)});
+function go(i){cur=Math.max(0,Math.min(S.length-1,i));S.forEach(function(s,k){s.className=k==cur?"on":""});B.forEach(function(b,k){b.className=k==cur?"on":""});
+B[cur].scrollIntoView({block:"nearest",inline:"center"});document.getElementById("pg").style.width=((cur+1)/S.length*100)+"%";
+document.getElementById("pv").style.visibility=cur==0?"hidden":"visible";document.getElementById("nx").style.visibility=cur==S.length-1?"hidden":"visible";
+try{window.scrollTo({top:0,behavior:"smooth"})}catch(e){window.scrollTo(0,0)}
+var v=document.querySelector("video");if(v&&cur!=4)v.pause()}
+B.forEach(function(b,i){b.onclick=function(){go(i)}});
+document.getElementById("pv").onclick=function(){go(cur-1)};document.getElementById("nx").onclick=function(){go(cur+1)};
+go(0);
+var Q=[["¿Qué busca el ODS 4?",["Erradicar el hambre","Una educación inclusiva, equitativa y de calidad para todos","Energía limpia y asequible"],1,"El ODS 4 busca garantizar una educación inclusiva, equitativa y de calidad (Naciones Unidas, 2018)."],
+["Según la ENLA 2024, ¿cuántos niños de 4.º de primaria comprenden bien lo que leen?",["Alrededor de 3 de cada 10","Alrededor de 6 de cada 10","Casi todos"],0,"Solo el 32,8 % alcanzó el nivel satisfactorio en lectura."],
+["En PISA 2022, ¿qué competencia retrocedió en el Perú?",["Lectura","Ciencia","Matemática"],2,"Lectura y ciencia se mantuvieron; matemática bajó: solo el 34 % alcanzó el nivel básico."],
 ["¿Qué porcentaje de estudiantes rurales tiene acceso a internet?",["13,2 %","48 %","75 %"],0,"La brecha digital rural es enorme: apenas el 13,2 %."],
-["¿Qué meta del ODS 4 busca escuelas con electricidad, internet y computadoras?",["Meta 4.1","Meta 4.a","Meta 4.6"],1,"La meta 4.a trata sobre instalaciones educativas adecuadas, como propone el Aula Conectada Solar."]];
+["¿A qué meta del ODS 4 responde principalmente el Aula Conectada Solar?",["Meta 4.1","Meta 4.a","Meta 4.6"],1,"La meta 4.a busca escuelas con electricidad, internet y computadoras."]];
 var n=0,p=0,el=function(x){return document.getElementById(x)};
-function show(){var q=Q[n];el("qq").textContent=(n+1)+". "+q[0];el("qf").textContent="";el("qb").disabled=true;el("qb").textContent="Siguiente";el("qn").textContent="Pregunta "+(n+1)+" de "+Q.length+" · Puntaje: "+p;
+function show(){var q=Q[n];el("qq").textContent=(n+1)+". "+q[0];el("qf").textContent="";el("qb").disabled=true;el("qb").textContent="Siguiente";
+el("qn").textContent="Pregunta "+(n+1)+" de "+Q.length+" · Puntaje: "+p;el("qp").style.width=(n/Q.length*100)+"%";
 var o=el("qo");o.innerHTML="";q[1].forEach(function(t,k){var x=document.createElement("button");x.className="op";x.textContent=t;x.onclick=function(){ans(k,x)};o.appendChild(x)})}
 function ans(k,x){var q=Q[n],bs=el("qo").querySelectorAll(".op");for(var j=0;j<bs.length;j++){bs[j].disabled=true;if(j==q[2])bs[j].className="op ok"}
-if(k==q[2]){p++;el("qf").innerHTML="<b>¡Correcto!</b> "+q[3]}else{x.className="op no";el("qf").innerHTML="<b>No exactamente.</b> "+q[3]}
-el("qn").textContent="Pregunta "+(n+1)+" de "+Q.length+" · Puntaje: "+p;el("qb").disabled=false;if(n==Q.length-1)el("qb").textContent="Ver resultado"}
-el("qb").onclick=function(){if(n<0){n=0;p=0;show();return}n++;if(n<Q.length)show();else{el("qq").textContent="¡Terminaste! Obtuviste "+p+" de "+Q.length+".";el("qo").innerHTML="";el("qf").textContent=p>=4?"Excelente: conoces bien la situación educativa del Perú.":"Revisa la sección “ODS 4 en el Perú” y vuelve a intentarlo.";el("qb").textContent="Reintentar";n=-1}};
+if(k==q[2]){p++;el("qf").innerHTML="<b style='color:#2E7D4F'>¡Correcto!</b> "+q[3]}else{x.className="op no";el("qf").innerHTML="<b style='color:#C5192D'>No exactamente.</b> "+q[3]}
+el("qn").textContent="Pregunta "+(n+1)+" de "+Q.length+" · Puntaje: "+p;el("qp").style.width=((n+1)/Q.length*100)+"%";el("qb").disabled=false;if(n==Q.length-1)el("qb").textContent="Ver resultado"}
+el("qb").onclick=function(){if(n<0){n=0;p=0;show();return}n++;if(n<Q.length)show();else{el("qq").textContent="¡Terminaste! Obtuviste "+p+" de "+Q.length+".";el("qo").innerHTML="";el("qf").textContent=p>=4?"Excelente: conoces bien la situación educativa del Perú.":"Revisa el paso 3 y vuelve a intentarlo.";el("qb").textContent="Reintentar";n=-1}};
 show();
 })();
 </script>
-</div>
 </body></html>
